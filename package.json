@@ -1,6 +1,6 @@
 {
   "name": "korean-watermark",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "눈에 보이는 워터마크와 보이지 않는 워터마크를 이미지·PDF에 넣고 확인하는 Node.js 라이브러리 | Add visible or invisible watermarks to images and PDFs and read invisible ones back. | setInvisibleWatermark(), getInvisibleWatermark(), drawPdfWatermark(), drawImageWatermark() | APICK REST API client",
   "keywords": [
     "korean",
